@@ -1,20 +1,20 @@
 {
-  "name": "repocrunch",
-  "package": "repocrunch",
-  "version": "1.0.0",
-  "title": "مكتبة repocrunch — مكتبة repocrunch للغة APL للغة APL",
-  "description": "مكتبة repocrunch للغة APL. كلمات عربية للغة APL تلف حزمة repocrunch.",
-  "entry": "repocrunch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "repocrunch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "repocrunch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-repocrunch"
+ "name": "repocrunch",
+ "package": "repocrunch",
+ "version": "1.0.0",
+ "title": "مكتبة repocrunch للغة APL",
+ "description": "مكتبة repocrunch للغة APL. كلمات عربية للغة APL تلف حزمة repocrunch.",
+ "entry": "repocrunch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "repocrunch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "repocrunch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-repocrunch"
 }
